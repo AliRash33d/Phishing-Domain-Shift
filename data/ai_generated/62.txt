@@ -1,0 +1,5 @@
+We’re updating identity verification protocols.
+Complete this one-time check.
+Verify: https://id-verification.fake/secure
+
+Takes 1–2 minutes.

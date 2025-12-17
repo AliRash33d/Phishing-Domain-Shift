@@ -1,0 +1,5 @@
+Hello everyone,
+Yesterday’s meeting notes have been uploaded.
+You can read them at: https://example.com/meeting-notes
+
+Thanks for attending the session.

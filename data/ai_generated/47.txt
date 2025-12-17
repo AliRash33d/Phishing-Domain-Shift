@@ -1,0 +1,5 @@
+A critical security patch requires your approval.
+Review patch details below.
+Patch Portal: https://systempatch.fake/review
+
+Applies within 12 hours.

@@ -1,0 +1,5 @@
+Hello Ali,
+Your travel itinerary is now available.
+You can download it here: https://example.com/itinerary
+
+Safe travels!

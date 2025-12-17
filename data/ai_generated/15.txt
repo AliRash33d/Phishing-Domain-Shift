@@ -1,0 +1,4 @@
+Hello,
+This is to inform you that your invoice has been received.
+We will process it within the next two business days.
+Thank you.

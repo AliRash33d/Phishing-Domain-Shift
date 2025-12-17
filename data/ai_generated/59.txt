@@ -1,0 +1,5 @@
+Your software key needs reactivation.
+Authenticate to generate a new key.
+Activation: https://softwareauth.fake/key
+
+Immediate attention recommended.

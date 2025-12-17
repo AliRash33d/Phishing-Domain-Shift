@@ -1,0 +1,5 @@
+A message for your account has been quarantined.
+Review it to release or delete.
+Quarantine: http://mail-quarantine.fake/view
+
+Held for 7 days.

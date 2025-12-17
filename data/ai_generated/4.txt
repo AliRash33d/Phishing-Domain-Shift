@@ -1,0 +1,4 @@
+Your multi-factor authentication token was used on a new device.
+If this was you, ignore this message.
+If not, you must review your sign-in attempt.
+Security Check: [REDACTED-LINK]

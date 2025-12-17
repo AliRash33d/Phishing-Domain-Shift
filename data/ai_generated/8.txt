@@ -1,0 +1,3 @@
+We detected multiple outbound emails flagged for review.
+To restore full access, verify account status.
+Verification Page: [REDACTED-LINK]

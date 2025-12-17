@@ -1,0 +1,5 @@
+A package addressed to you couldn't be delivered.
+Verify your information to reschedule delivery.
+Reschedule: http://delivery-failure.fake/track
+
+Ignore if this isn’t yours.

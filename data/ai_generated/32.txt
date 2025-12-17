@@ -1,0 +1,5 @@
+We detected password reuse across multiple services.
+Reset your password immediately for safety.
+Reset link: http://security-reset.fake/password
+
+This is a precautionary alert.

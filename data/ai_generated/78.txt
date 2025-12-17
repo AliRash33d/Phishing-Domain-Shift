@@ -1,0 +1,5 @@
+Hi team,
+The API documentation has been updated.
+You can view it here: https://example.com/api-docs
+
+Please follow the new guidelines.

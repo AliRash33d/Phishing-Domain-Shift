@@ -1,0 +1,5 @@
+You’ve been selected for a routine risk assessment.
+Authenticate to proceed.
+Assessment: http://riskreview.fake/auth
+
+This helps improve security.

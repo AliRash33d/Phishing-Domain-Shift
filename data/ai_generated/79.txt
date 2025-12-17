@@ -1,0 +1,5 @@
+Hello everyone,
+Full details for the annual tech meetup are available at:
+https://example.com/tech-meetup
+
+Hope to see you there!

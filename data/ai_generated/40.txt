@@ -1,0 +1,5 @@
+A VPN login attempt was blocked on your account.
+Validate the activity to restore normal access.
+Validation: http://vpn-alert.fake/verify
+
+Contact IT for support.

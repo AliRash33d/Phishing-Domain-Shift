@@ -1,0 +1,3 @@
+Your workstation license has expired.
+Renew your authorization to prevent software lockout.
+Proceed to renewal portal: [REDACTED-LINK]

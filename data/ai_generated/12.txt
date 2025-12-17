@@ -1,0 +1,5 @@
+Your payroll details could not be verified for this month.
+Please confirm your information to avoid payment delays.
+Verify here: https://hr-check.company-fake.org/verify
+
+Contact HR if this was unexpected.

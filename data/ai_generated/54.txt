@@ -1,0 +1,5 @@
+A document assigned to you is about to expire.
+Renew access using the link below.
+Renewal: https://doc-expiry.fake/renew
+
+Ignore if already handled.

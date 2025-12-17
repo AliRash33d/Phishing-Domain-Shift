@@ -1,0 +1,5 @@
+Your workstation license needs renewal.
+Failure to renew will restrict software access.
+Renew here: https://workstation-license.fake/update
+
+IT Support is available if needed.

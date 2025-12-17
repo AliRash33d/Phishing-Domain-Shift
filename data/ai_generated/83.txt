@@ -1,0 +1,5 @@
+Hi,
+Your payment has been processed successfully.
+View your receipt here: https://example.com/receipt987
+
+Thank you for your cooperation.

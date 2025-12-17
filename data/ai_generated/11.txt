@@ -1,0 +1,5 @@
+Your password will expire in the next 12 hours.
+To avoid interruption, please review your account status.
+Update now: http://secure-update-auth.fake/reset
+
+If you've recently changed your password, ignore this message.

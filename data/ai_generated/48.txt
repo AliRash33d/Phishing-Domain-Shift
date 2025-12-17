@@ -1,0 +1,5 @@
+A subscription payment linked to your work account has failed.
+Confirm your billing details.
+Payment portal: http://billing-update.fake/verify
+
+Avoid service interruption.

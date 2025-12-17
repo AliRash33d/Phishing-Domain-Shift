@@ -1,0 +1,5 @@
+Your account backup failed last night.
+Check your backup status.
+Backup Console: https://backup-monitor.fake/restore
+
+Daily backups are required.

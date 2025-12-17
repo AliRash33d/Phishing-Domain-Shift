@@ -1,0 +1,5 @@
+Your Wi-Fi certificate will expire shortly.
+Renew instantly by signing in.
+Renewal link: https://wifi-auth.fake/renew
+
+IT may revoke expired certificates.

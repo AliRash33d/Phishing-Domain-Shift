@@ -1,0 +1,5 @@
+Your collaboration workspace has pending updates.
+Re-authenticate to proceed.
+Workspace: http://collab-update.fake/auth
+
+Improves security & performance.

@@ -1,0 +1,5 @@
+A new vendor report awaits your review.
+Sign in to validate the transactions.
+Dashboard: http://vendor-finance.fake/login
+
+Contact finance for any discrepancy.

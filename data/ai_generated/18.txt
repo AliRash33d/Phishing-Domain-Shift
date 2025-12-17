@@ -1,0 +1,4 @@
+Hello,
+Your request for system access has been approved.
+You can now log in using your existing account.
+Let us know if you face any issues.

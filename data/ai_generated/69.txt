@@ -1,0 +1,5 @@
+A procurement request awaits your approval.
+Sign in to finalize it.
+Portal: https://procurement.fake/approve
+
+Pending items halt purchases.

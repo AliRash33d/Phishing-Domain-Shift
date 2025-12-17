@@ -1,0 +1,390 @@
+text,label
+"Your account password is scheduled to expire today.
+To avoid disruption to your work, please review the notice.
+Do not ignore this alert.
+Security Review Portal: [REDACTED-LINK]
+If this wasnâ€™t you, contact IT.",1
+"Your security compliance training is overdue.
+To stay compliant, log into the portal.
+Training Portal: [REDACTED-LINK]",1
+"Your password will expire in the next 12 hours.
+To avoid interruption, please review your account status.
+Update now: http://secure-update-auth.fake/reset
+
+If you've recently changed your password, ignore this message.",1
+"Your payroll details could not be verified for this month.
+Please confirm your information to avoid payment delays.
+Verify here: https://hr-check.company-fake.org/verify
+
+Contact HR if this was unexpected.",1
+"I need immediate confirmation of your employee credentials for the audit.
+Complete this before 3 PM.
+Secure form: http://ceo-credentials-check.fake/submit
+
+Reply once submitted.",1
+"Hey,
+Happy Birthday!
+Hope you have an amazing day filled with joy.
+Wishing you all the best!",0
+"Hello,
+This is to inform you that your invoice has been received.
+We will process it within the next two business days.
+Thank you.",0
+"Hi team,
+Todayâ€™s brainstorming session will be held in Room 104.
+Snacks will be provided.
+See you there!",0
+"Hello students,
+The assignment deadline has been extended to Sunday night.
+Use the extra time to refine your submissions.
+Best of luck!",0
+"Hello,
+Your request for system access has been approved.
+You can now log in using your existing account.
+Let us know if you face any issues.",0
+"Hi,
+Just a quick reminder to fill out the weekly progress form.
+It helps us track team activities.
+Thanks!",0
+"HR has updated the payroll schedule for this month.
+Please confirm your employee information to avoid delays.
+Review document at: [REDACTED-LINK]
+If the page doesnâ€™t load, contact Payroll Support.",1
+"Dear team,
+Please welcome Sara, our new software engineer.
+She will be joining the backend team starting Monday.
+Letâ€™s give her a warm welcome.",0
+"Hello everyone,
+Our monthly newsletter is now available.
+It includes updates on ongoing projects and achievements.
+Hope you enjoy reading it!",0
+"Hi team,
+The updated remote-work policy is now available.
+Please review it here: https://example.com/hr-policy
+
+Let us know if you have any questions.",0
+"A new device attempted to log into your account.
+Review this activity to secure your profile.
+Check the alert: https://security-alerts.fake/mfa-review
+
+If this was you, no action is needed.",0
+"You've been granted access to a confidential document.
+Log in to view the file.
+Open viewer: http://docs-share.fakeaccess.net/open
+
+This link will expire in 24 hours.",1
+"Your workstation license needs renewal.
+Failure to renew will restrict software access.
+Renew here: https://workstation-license.fake/update
+
+IT Support is available if needed.",1
+"Your helpdesk ticket is scheduled to close.
+Verify your account to keep the ticket active.
+Access ticket: http://it-help.fake/support/ticket
+
+Act promptly to avoid closure.",1
+"We detected unusual email activity originating from your account.
+Review the logs immediately.
+Log Review: https://mailsecurity.fake/logs
+
+Ignore if you recently performed bulk email tasks.",1
+"A new vendor report awaits your review.
+Sign in to validate the transactions.
+Dashboard: http://vendor-finance.fake/login
+
+Contact finance for any discrepancy.",1
+"Your annual compliance training is overdue.
+Log in to complete the module.
+Training Portal: https://training-secure.fake/session
+
+Completion is mandatory for all staff.",1
+"Ali, I need you to verify your company login for a vendor audit.
+Complete the verification within the hour.
+Access the secure form here: [REDACTED-LINK]
+Send me confirmation when done.",1
+"Your cloud storage is almost full.
+Increase or review your current usage.
+Manage storage: http://cloud-quota.fake/manage
+
+Automatic cleanup will begin soon.",1
+"Your conference registration requires final confirmation.
+Approve using the link below.
+Approval page: https://events-confirm.fake/approve
+
+Unapproved requests are cancelled automatically.",1
+"We detected password reuse across multiple services.
+Reset your password immediately for safety.
+Reset link: http://security-reset.fake/password
+
+This is a precautionary alert.",1
+"The audit team requires confirmation of your login records.
+Submit details using the secure portal.
+Portal: https://audit-review.fake/employee
+
+Due in 24 hours.",1
+"A package addressed to you couldn't be delivered.
+Verify your information to reschedule delivery.
+Reschedule: http://delivery-failure.fake/track
+
+Ignore if this isnâ€™t yours.",1
+"A package addressed to you couldn't be delivered.
+Verify your information to reschedule delivery.
+Reschedule: http://delivery-failure.fake/track
+
+Ignore if this isnâ€™t yours.",1
+"Remote access settings have changed for employees.
+Review and confirm your access.
+Access portal: https://remote-policy.fake/review
+
+Changes apply immediately.",1
+"You have 2 secure messages waiting.
+Log in to decrypt and read them.
+Message Center: http://secure-messages.fake/inbox
+
+Messages expire in 48 hours.",1
+"Your Wi-Fi certificate will expire shortly.
+Renew instantly by signing in.
+Renewal link: https://wifi-auth.fake/renew
+
+IT may revoke expired certificates.",1
+"A tax adjustment requires your confirmation.
+Review the details below.
+Tax portal: http://payroll-tax.fake/review
+
+Do not delay, or your paycheck may be affected.",1
+"Your multi-factor authentication token was used on a new device.
+If this was you, ignore this message.
+If not, you must review your sign-in attempt.
+Security Check: [REDACTED-LINK]",1
+"A VPN login attempt was blocked on your account.
+Validate the activity to restore normal access.
+Validation: http://vpn-alert.fake/verify
+
+Contact IT for support.",1
+"You received a confidential meeting invitation.
+Sign in to view details.
+Calendar link: https://calendar-secure.fake/invite
+
+This event is internal only.",1
+"Email security protocols have been upgraded.
+Re-authenticate to activate new protection.
+Activation page: http://inbox-update.fake/auth
+
+Takes less than 30 seconds.",1
+"We noticed slow performance on your account.
+Optimize your profile via the secure tool.
+Optimize: https://account-tools.fake/optimize
+
+This can improve load times.",1
+"Your travel reimbursement is pending confirmation.
+Please authenticate to finalize the claim.
+Form: http://travel-claims.fake/confirm
+
+Unconfirmed claims are paused.",1
+"HR has released updated workplace policies.
+Log in to acknowledge.
+Acknowledge here: https://hr-policy.fake/ack
+
+All employees must review the update.",1
+"Youâ€™ve been added to a new project folder.
+Log in to access the files.
+Folder link: http://project-share.fake/files
+
+Let your manager know if this is incorrect.",1
+"A critical security patch requires your approval.
+Review patch details below.
+Patch Portal: https://systempatch.fake/review
+
+Applies within 12 hours.",1
+"A subscription payment linked to your work account has failed.
+Confirm your billing details.
+Payment portal: http://billing-update.fake/verify
+
+Avoid service interruption.",1
+"HR requires your signature on updated agreements.
+Access your document below.
+Agreement: https://agreements.fake/sign
+
+Contact HR for questions.",1
+"A confidential document has been shared with you.
+Access requires updated login authorization.
+Open secure viewer: [REDACTED-LINK]
+Contact IT if you expected no documents.",1
+"Complete your quarterly security questionnaire.
+Authentication is required.
+Start here: http://security-quiz.fake/start
+
+Deadline: Friday.",1
+"Your device needs to be matched with inventory records.
+Verify device details.
+Inventory: http://device-check.fake/verify
+
+Takes about 1 minute.",1
+"Your account backup failed last night.
+Check your backup status.
+Backup Console: https://backup-monitor.fake/restore
+
+Daily backups are required.",1
+"Your collaboration workspace has pending updates.
+Re-authenticate to proceed.
+Workspace: http://collab-update.fake/auth
+
+Improves security & performance.",1
+"A document assigned to you is about to expire.
+Renew access using the link below.
+Renewal: https://doc-expiry.fake/renew
+
+Ignore if already handled.",1
+"Systems are migrating tonight.
+Confirm your user settings beforehand.
+Settings link: http://migration-check.fake/settings
+
+This ensures smooth access.",1
+"Youâ€™ve been selected for a routine risk assessment.
+Authenticate to proceed.
+Assessment: http://riskreview.fake/auth
+
+This helps improve security.",1
+"You have been assigned a confidential survey.
+Sign in to access it.
+Survey Link: https://survey-secure.fake/start
+
+Responses remain internal.",1
+"A message for your account has been quarantined.
+Review it to release or delete.
+Quarantine: http://mail-quarantine.fake/view
+
+Held for 7 days.",1
+"Your software key needs reactivation.
+Authenticate to generate a new key.
+Activation: https://softwareauth.fake/key
+
+Immediate attention recommended.",1
+"Your workstation license has expired.
+Renew your authorization to prevent software lockout.
+Proceed to renewal portal: [REDACTED-LINK]",1
+"A performance report is available for your device.
+Sign in to review it.
+Report: http://performance-check.fake/report
+
+Optional but recommended.",1
+hello how are you doing?,0
+"Weâ€™re updating identity verification protocols.
+Complete this one-time check.
+Verify: https://id-verification.fake/secure
+
+Takes 1â€“2 minutes.",0
+"Your timesheet contains unverified entries.
+Authenticate to approve them.
+Timesheet: http://timesheet-verify.fake/review
+
+Deadline: Today.",0
+"A meeting recording is available for you.
+Log in to watch.
+Recording link: https://meetings.fake/recording
+
+Expires in 5 days.",0
+"A meeting recording is available for you.
+Log in to watch.
+Recording link: https://meetings.fake/recording
+
+Expires in 5 days.",0
+"You've been invited to view internal job listings.
+Authenticate to explore roles.
+Careers Portal: http://internal-careers.fake/login
+
+Exclusive to employees.",0
+"Your antivirus subscription has expired.
+Renew via the secure portal.
+Renew here: https://antivirus-update.fake/renew
+
+Protection may be limited.",0
+"Your expense report needs resubmission.
+Review the flagged items.
+Report: http://expenses.fake/review
+
+Submit corrections ASAP.",0
+"A procurement request awaits your approval.
+Sign in to finalize it.
+Portal: https://procurement.fake/approve
+
+Pending items halt purchases.",0
+"A helpdesk ticket linked to your account will auto-close in 24 hours.
+Verify your employee profile to keep it active.
+View ticket information: [REDACTED-LINK]",1
+"Your device needs confirmation for the latest patch.
+Authenticate to verify installation.
+Patch Console: https://update-secure.fake/confirm
+
+This improves system stability.",0
+"Hello everyone,
+Yesterdayâ€™s meeting notes have been uploaded.
+You can read them at: https://example.com/meeting-notes
+
+Thanks for attending the session.",0
+"Dear staff,
+Our February newsletter is live.
+Check it out: https://example.com/newsletter
+
+Hope you enjoy the updates!",0
+"Hello students,
+All study materials for Week 3 are uploaded.
+Access them here: https://example.com/class-resources
+
+Let me know if anything is missing.",0
+"Hi,
+Iâ€™m sharing the updated wireframe design.
+Download from: https://example.com/design-v2
+
+Please review before tomorrow.",0
+"Hello,
+We value your feedback.
+Please fill out the quick survey: https://example.com/feedback-survey
+
+It takes less than 2 minutes.",0
+"Hi Ali,
+You can enroll in the new AI course using the link below:
+https://example.com/ai-course
+
+Let me know once you're registered.",0
+"Hello,
+Your support ticket has been created.
+You can track it at: https://example.com/support/ticket123
+
+Weâ€™ll update you soon.",0
+"Hi team,
+The API documentation has been updated.
+You can view it here: https://example.com/api-docs
+
+Please follow the new guidelines.",0
+"Hello everyone,
+Full details for the annual tech meetup are available at:
+https://example.com/tech-meetup
+
+Hope to see you there!",0
+"We detected multiple outbound emails flagged for review.
+To restore full access, verify account status.
+Verification Page: [REDACTED-LINK]",1
+"Hi,
+The project repository has been pushed to the server.
+Clone it using: https://example.com/git/project
+
+Let me know if you face issues accessing it.",0
+"Hello Ali,
+Your travel itinerary is now available.
+You can download it here: https://example.com/itinerary
+
+Safe travels!",0
+"Hello,
+Photos from last weekâ€™s event have been uploaded.
+Check the gallery: https://example.com/gallery
+
+Feel free to download your favorites.",0
+"Hi,
+Your payment has been processed successfully.
+View your receipt here: https://example.com/receipt987
+
+Thank you for your cooperation.",0
+"A new financial report is available in the vendor dashboard.
+Sign in to confirm recent transactions.
+Dashboard Access: [REDACTED-LINK]",1

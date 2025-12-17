@@ -1,0 +1,5 @@
+Your cloud storage is almost full.
+Increase or review your current usage.
+Manage storage: http://cloud-quota.fake/manage
+
+Automatic cleanup will begin soon.

@@ -1,0 +1,5 @@
+Your account password is scheduled to expire today.
+To avoid disruption to your work, please review the notice.
+Do not ignore this alert.
+Security Review Portal: [REDACTED-LINK]
+If this wasn’t you, contact IT.

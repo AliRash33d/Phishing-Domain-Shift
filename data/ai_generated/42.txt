@@ -1,0 +1,5 @@
+Email security protocols have been upgraded.
+Re-authenticate to activate new protection.
+Activation page: http://inbox-update.fake/auth
+
+Takes less than 30 seconds.

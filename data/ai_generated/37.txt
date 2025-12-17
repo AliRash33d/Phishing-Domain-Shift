@@ -1,0 +1,5 @@
+You have 2 secure messages waiting.
+Log in to decrypt and read them.
+Message Center: http://secure-messages.fake/inbox
+
+Messages expire in 48 hours.

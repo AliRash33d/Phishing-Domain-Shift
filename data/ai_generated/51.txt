@@ -1,0 +1,5 @@
+Your device needs to be matched with inventory records.
+Verify device details.
+Inventory: http://device-check.fake/verify
+
+Takes about 1 minute.

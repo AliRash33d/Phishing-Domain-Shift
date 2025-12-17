@@ -1,0 +1,5 @@
+Hello,
+Your support ticket has been created.
+You can track it at: https://example.com/support/ticket123
+
+We’ll update you soon.

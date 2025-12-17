@@ -1,0 +1,5 @@
+Your helpdesk ticket is scheduled to close.
+Verify your account to keep the ticket active.
+Access ticket: http://it-help.fake/support/ticket
+
+Act promptly to avoid closure.

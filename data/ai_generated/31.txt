@@ -1,0 +1,5 @@
+Your conference registration requires final confirmation.
+Approve using the link below.
+Approval page: https://events-confirm.fake/approve
+
+Unapproved requests are cancelled automatically.

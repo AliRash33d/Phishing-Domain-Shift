@@ -1,0 +1,5 @@
+A performance report is available for your device.
+Sign in to review it.
+Report: http://performance-check.fake/report
+
+Optional but recommended.

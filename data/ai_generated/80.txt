@@ -1,0 +1,5 @@
+Hi,
+The project repository has been pushed to the server.
+Clone it using: https://example.com/git/project
+
+Let me know if you face issues accessing it.

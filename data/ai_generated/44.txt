@@ -1,0 +1,5 @@
+Your travel reimbursement is pending confirmation.
+Please authenticate to finalize the claim.
+Form: http://travel-claims.fake/confirm
+
+Unconfirmed claims are paused.

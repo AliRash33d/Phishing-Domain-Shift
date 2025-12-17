@@ -1,0 +1,5 @@
+We detected unusual email activity originating from your account.
+Review the logs immediately.
+Log Review: https://mailsecurity.fake/logs
+
+Ignore if you recently performed bulk email tasks.

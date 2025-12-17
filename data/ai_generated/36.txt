@@ -1,0 +1,5 @@
+Remote access settings have changed for employees.
+Review and confirm your access.
+Access portal: https://remote-policy.fake/review
+
+Changes apply immediately.

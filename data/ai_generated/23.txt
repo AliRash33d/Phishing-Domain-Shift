@@ -1,0 +1,5 @@
+A new device attempted to log into your account.
+Review this activity to secure your profile.
+Check the alert: https://security-alerts.fake/mfa-review
+
+If this was you, no action is needed.
